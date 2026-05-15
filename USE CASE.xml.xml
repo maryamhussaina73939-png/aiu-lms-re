@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1654" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1400" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- TITLE -->
+    <!-- ═══════════════════════════════════════ -->
+    <mxCell id="title" value="AIU Moodle Learning Management System — Use Case Diagram"
+      style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;
+             fontSize=18;fontStyle=1;fontColor=#1F3864;"
+      vertex="1" parent="1">
+      <mxGeometry x="400" y="20" width="1100" height="40" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SYSTEM BOUNDARY -->
+    <!-- ═══════════════════════════════════════ -->
+    <mxCell id="boundary" value=""
+      style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#1F3864;
+             strokeWidth=3;verticalAlign=top;opacity=40;"
+      vertex="1" parent="1">
+      <mxGeometry x="200" y="70" width="1380" height="1160" as="geometry" />
+    </mxCell>
+    <mxCell id="boundary_label" value="SYSTEM BOUNDARY"
+      style="text;html=1;strokeColor=none;fillColor=none;align=center;
+             fontSize=12;fontStyle=1;fontColor=#1F3864;"
+      vertex="1" parent="1">
+      <mxGeometry x="700" y="80" width="500" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ACTOR: STUDENT — far left -->
+    <!-- ═══════════════════════════════════════ -->
+    <mxCell id="student" value="STUDENT"
+      style="shape=mxgraph.uml.actor;whiteSpace=wrap;html=1;
+             fillColor=#dae8fc;strokeColor=#1F3864;
+             fontStyle=1;fontSize=12;verticalLabelPosition=bottom;labelPosition=center;verticalAlign=top;"
+      vertex="1" parent="1">
+      <mxGeometry x="60" y="480" width="60" height="100" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ACTOR: LECTURER — far right top -->
+    <!-- ═══════════════════════════════════════ -->
+    <mxCell id="lecturer" value="Lecturer"
+      style="shape=mxgraph.uml.actor;whiteSpace=wrap;html=1;
+             fillColor=#d5e8d4;strokeColor=#1F3864;
+             fontStyle=1;fontSize=12;verticalLabelPosition=bottom;labelPosition=center;verticalAlign=top;"
+      vertex="1" parent="1">
+      <mxGeometry x="1770" y="300" width="60" height="100" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ACTOR: ADMINISTRATOR — far right bottom -->
+    <!-- ═══════════════════════════════════════ -->
+    <mxCell id="admin" value="Administrator"
+      style="shape=mxgraph.uml.actor;whiteSpace=wrap;html=1;
+             fillColor=#ffe6cc;strokeColor=#1F3864;
+             fontStyle=1;fontSize=12;verticalLabelPosition=bottom;labelPosition=center;verticalAlign=top;"
+      vertex="1" parent="1">
+      <mxGeometry x="1770" y="820" width="60" height="100" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ROW 1 — AUTHENTICATION -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-01: Log In to System -->
+    <mxCell id="uc01" value="UC-01&#xa;Log In to System"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#fff2cc;strokeColor=#d6b656;
+             fontSize=11;fontStyle=1;"
+      vertex="1" parent="1">
+      <mxGeometry x="680" y="120" width="200" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- UC-02: Reset Forgotten Password -->
+    <mxCell id="uc02" value="UC-02&#xa;Reset Forgotten Password"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#fff2cc;strokeColor=#d6b656;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="1020" y="120" width="200" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ROW 2 — CONTENT MANAGEMENT -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-03: Access & Browse Course Content -->
+    <mxCell id="uc03" value="UC-03&#xa;Access &amp; Browse Course Content"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#d5e8d4;strokeColor=#82b366;
+             fontSize=11;fontStyle=1;"
+      vertex="1" parent="1">
+      <mxGeometry x="360" y="290" width="220" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- UC-04: Upload Course Materials -->
+    <mxCell id="uc04" value="UC-04&#xa;Upload Course Materials"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#d5e8d4;strokeColor=#82b366;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="720" y="290" width="200" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ROW 3 — ASSESSMENT -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-05: Submit Assignment -->
+    <mxCell id="uc05" value="UC-05&#xa;Submit Assignment"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#fad7ac;strokeColor=#d79b00;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="340" y="490" width="200" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- UC-06: Take Quiz -->
+    <mxCell id="uc06" value="UC-06&#xa;Take Quiz"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#fad7ac;strokeColor=#d79b00;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="620" y="490" width="200" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- UC-07: Create and Grade Assessment -->
+    <mxCell id="uc07" value="UC-07&#xa;Create and Grade Assessment"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#fad7ac;strokeColor=#d79b00;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="990" y="490" width="210" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ROW 4 — COMMUNICATION -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-08: Post Course Announcement -->
+    <mxCell id="uc08" value="UC-08&#xa;Post Course Announcement"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#e1d5e7;strokeColor=#9673a6;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="990" y="680" width="210" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ROW 5 — REPORTING / ADMINISTRATION -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-09: View Grades & Progress Report -->
+    <mxCell id="uc09" value="UC-09&#xa;View Grades &amp; Progress Report"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#f8cecc;strokeColor=#b85450;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="480" y="870" width="220" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- UC-10: Manage User Enrolment -->
+    <mxCell id="uc10" value="UC-10&#xa;Manage User Enrolment"
+      style="ellipse;whiteSpace=wrap;html=1;
+             fillColor=#f8cecc;strokeColor=#b85450;
+             fontSize=11;"
+      vertex="1" parent="1">
+      <mxGeometry x="990" y="870" width="210" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- ACTOR ASSOCIATIONS (solid lines) -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- STUDENT associations -->
+    <mxCell id="s_uc01" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="student" target="uc01" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="s_uc03" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="student" target="uc03" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="s_uc05" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="student" target="uc05" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="s_uc06" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="student" target="uc06" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="s_uc09" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="student" target="uc09" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+    <!-- LECTURER associations -->
+    <mxCell id="l_uc01" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="lecturer" target="uc01" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="l_uc04" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="lecturer" target="uc04" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="l_uc07" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="lecturer" target="uc07" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="l_uc08" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="lecturer" target="uc08" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="l_uc09" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="lecturer" target="uc09" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+    <!-- ADMIN associations -->
+    <mxCell id="a_uc01" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="admin" target="uc01" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+    <mxCell id="a_uc10" style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;" edge="1" source="admin" target="uc10" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- <<extend>> RELATIONSHIPS (dashed, open arrow, label) -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-02 <<extend>> UC-01 : password reset is optional at login -->
+    <mxCell id="ext_02_01" value="&lt;&lt;extend&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#d6b656;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#7d6608;
+             exitX=0;exitY=0.5;exitDx=0;exitDy=0;
+             entryX=1;entryY=0.5;entryDx=0;entryDy=0;"
+      edge="1" source="uc02" target="uc01" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- UC-06 <<extend>> UC-03 : taking a quiz is an optional extension of browsing content -->
+    <mxCell id="ext_06_03" value="&lt;&lt;extend&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#d79b00;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#7d4e00;
+             exitX=0.5;exitY=0;exitDx=0;exitDy=0;
+             entryX=0.5;entryY=1;entryDx=0;entryDy=0;"
+      edge="1" source="uc06" target="uc03" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="720" y="270" />
+          <mxPoint x="470" y="270" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+
+    <!-- UC-05 <<extend>> UC-09 : after submitting assignment, grade may appear in progress report -->
+    <mxCell id="ext_05_09" value="&lt;&lt;extend&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#b85450;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#6d1f1c;
+             exitX=0.5;exitY=1;exitDx=0;exitDy=0;
+             entryX=0;entryY=0.5;entryDx=0;entryDy=0;"
+      edge="1" source="uc05" target="uc09" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- UC-06 <<extend>> UC-09 : after taking quiz, grade may appear in progress report -->
+    <mxCell id="ext_06_09" value="&lt;&lt;extend&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#b85450;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#6d1f1c;
+             exitX=0.5;exitY=1;exitDx=0;exitDy=0;
+             entryX=0.3;entryY=0;entryDx=0;entryDy=0;"
+      edge="1" source="uc06" target="uc09" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- <<include>> RELATIONSHIPS (dashed, open arrow, label) -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- UC-04 <<include>> UC-03 : uploading materials requires the content access context -->
+    <mxCell id="inc_04_03" value="&lt;&lt;include&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#82b366;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#3a6b1e;
+             exitX=0;exitY=0.5;exitDx=0;exitDy=0;
+             entryX=1;entryY=0.5;entryDx=0;entryDy=0;"
+      edge="1" source="uc04" target="uc03" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- UC-07 <<include>> UC-04 : creating assessment is part of managing course content -->
+    <mxCell id="inc_07_04" value="&lt;&lt;include&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#d79b00;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#7d4e00;
+             exitX=0.5;exitY=0;exitDx=0;exitDy=0;
+             entryX=0.5;entryY=1;entryDx=0;entryDy=0;"
+      edge="1" source="uc07" target="uc04" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1095" y="430" />
+          <mxPoint x="820" y="430" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+
+    <!-- UC-08 <<include>> UC-04 : announcements are posted within course content management -->
+    <mxCell id="inc_08_04" value="&lt;&lt;include&gt;&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;
+             strokeColor=#9673a6;strokeWidth=1.5;
+             fontSize=10;fontStyle=2;fontColor=#5a3777;
+             exitX=0;exitY=0;exitDx=0;exitDy=0;
+             entryX=1;entryY=1;entryDx=0;entryDy=0;"
+      edge="1" source="uc08" target="uc04" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- LEGEND -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="legend_box" value=""
+      style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1.5;"
+      vertex="1" parent="1">
+      <mxGeometry x="215" y="1000" width="1150" height="210" as="geometry" />
+    </mxCell>
+
+    <mxCell id="leg_title" value="LEGEND"
+      style="text;html=1;strokeColor=none;fillColor=none;align=center;
+             fontStyle=1;fontSize=13;fontColor=#1F3864;"
+      vertex="1" parent="1">
+      <mxGeometry x="650" y="1008" width="200" height="22" as="geometry" />
+    </mxCell>
+
+    <!-- Actor symbol -->
+    <mxCell id="leg_actor_icon" value=""
+      style="shape=mxgraph.uml.actor;fillColor=#dae8fc;strokeColor=#1F3864;"
+      vertex="1" parent="1">
+      <mxGeometry x="235" y="1038" width="24" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_actor_text" value="Actor"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="265" y="1048" width="80" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- Use case ellipse -->
+    <mxCell id="leg_uc_icon" value=""
+      style="ellipse;fillColor=#ffffff;strokeColor=#1F3864;"
+      vertex="1" parent="1">
+      <mxGeometry x="355" y="1048" width="70" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_uc_text" value="Use Case (ellipse)"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="433" y="1048" width="130" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- Association line -->
+    <mxCell id="leg_assoc_line" value=""
+      style="endArrow=none;strokeColor=#1F3864;strokeWidth=1.5;"
+      edge="1" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="580" y="1060" as="sourcePoint" />
+        <mxPoint x="640" y="1060" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="leg_assoc_text" value="Association — actor interacts with use case"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="648" y="1048" width="280" height="20" as="geometry" />
+    </mxCell>
+
+    <!-- extend dashed -->
+    <mxCell id="leg_ext_line" value=""
+      style="endArrow=open;endFill=0;dashed=1;strokeColor=#666666;strokeWidth=1.5;"
+      edge="1" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="235" y="1105" as="sourcePoint" />
+        <mxPoint x="300" y="1105" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="leg_ext_label" value="&lt;&lt;extend&gt;&gt; — optional/conditional flow from extending UC to base UC"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="308" y="1093" width="480" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_ext_example" value="e.g. UC-02 extends UC-01 (password reset is optional at login)"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=9;fontStyle=2;"
+      vertex="1" parent="1">
+      <mxGeometry x="308" y="1108" width="430" height="18" as="geometry" />
+    </mxCell>
+
+    <!-- include dashed -->
+    <mxCell id="leg_inc_line" value=""
+      style="endArrow=open;endFill=0;dashed=1;strokeColor=#666666;strokeWidth=1.5;"
+      edge="1" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="235" y="1150" as="sourcePoint" />
+        <mxPoint x="300" y="1150" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="leg_inc_label" value="&lt;&lt;include&gt;&gt; — mandatory inclusion: base UC always invokes included UC"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="308" y="1138" width="480" height="20" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_inc_example" value="e.g. UC-04 includes UC-03 (uploading materials requires accessing content first)"
+      style="text;html=1;strokeColor=none;fillColor=none;fontSize=9;fontStyle=2;"
+      vertex="1" parent="1">
+      <mxGeometry x="308" y="1153" width="480" height="18" as="geometry" />
+    </mxCell>
+
+    <!-- Colour key -->
+    <mxCell id="ck_title" value="Colour Key:"
+      style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="800" y="1093" width="100" height="20" as="geometry" />
+    </mxCell>
+
+    <mxCell id="ck1" value="Authentication (UC-01, UC-02)"
+      style="ellipse;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;"
+      vertex="1" parent="1">
+      <mxGeometry x="800" y="1115" width="190" height="26" as="geometry" />
+    </mxCell>
+    <mxCell id="ck2" value="Content Management (UC-03, UC-04)"
+      style="ellipse;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;"
+      vertex="1" parent="1">
+      <mxGeometry x="1005" y="1115" width="210" height="26" as="geometry" />
+    </mxCell>
+    <mxCell id="ck3" value="Assessment (UC-05, UC-06, UC-07)"
+      style="ellipse;fillColor=#fad7ac;strokeColor=#d79b00;fontSize=9;"
+      vertex="1" parent="1">
+      <mxGeometry x="800" y="1148" width="210" height="26" as="geometry" />
+    </mxCell>
+    <mxCell id="ck4" value="Communication (UC-08)"
+      style="ellipse;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=9;"
+      vertex="1" parent="1">
+      <mxGeometry x="1020" y="1148" width="180" height="26" as="geometry" />
+    </mxCell>
+    <mxCell id="ck5" value="Reporting / Admin (UC-09, UC-10)"
+      style="ellipse;fillColor=#f8cecc;strokeColor=#b85450;fontSize=9;"
+      vertex="1" parent="1">
+      <mxGeometry x="910" y="1180" width="210" height="26" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>
